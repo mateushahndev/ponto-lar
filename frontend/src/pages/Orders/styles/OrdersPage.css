@@ -1,0 +1,13 @@
+.orders {
+    max-width: 1200px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.orders-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4rem;
+}

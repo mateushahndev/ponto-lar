@@ -1,0 +1,50 @@
+.product {
+    border: 1px solid rgba(255, 166, 0, 0.108);
+    padding: 2rem;
+}
+
+.product img {
+    width: 100%;
+}
+
+.product-infos {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.product-infos #name {
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+.product-infos #price {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.product-infos select {
+    width: 50px;
+    margin-top: 5px;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    color: #f1f1f1;
+    padding: .3rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.product-btn button {
+    margin-top: 35px;
+    width: 100%;
+    padding: .4rem;
+    background-color: orange;
+    color: #f1f1f1;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}

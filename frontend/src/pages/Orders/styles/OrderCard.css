@@ -1,0 +1,160 @@
+.order-card {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 2rem 1rem;
+    margin: 2rem;
+    border: 1px solid #ccccccd7;
+    border-radius: 10px;
+}
+
+.order-header {
+    display: grid;
+    grid-template-columns: 1fr 500px 1fr;
+    padding-bottom: .8rem;
+}
+
+.order-header p {
+    font-weight: 500;
+}
+
+.order-prods-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.order-details {
+    display: grid;
+    grid-template-columns: 200px 550px 1fr;
+    padding-top: .8rem;
+}
+
+.order-details img {
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.order-prod {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 2rem 2rem 0;
+}
+
+.order-prod h3 {
+    font-weight: 600;
+}
+
+.order-prod p, .order-prod small {
+    font-size: .9rem;
+}
+
+.order-button button {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: .3rem 1rem;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+.order-button button p {
+    font-weight: 600;
+}
+
+.track-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.track-btn button {
+    padding: .3rem 2rem;
+    font-size: 1rem;
+    background-color: transparent;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+hr {
+    border: 1px solid #aaaaaa4b;
+}
+
+@media (max-width: 1200px) {
+    
+    .order-header {
+        grid-template-columns: 1fr 300px 1fr;
+    }
+
+    .order-details {
+        grid-template-columns: 200px 350px 1fr;
+    }
+}
+
+@media (max-width: 820px) {
+
+    .order-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-inline: .5rem;
+    }
+
+    .order-details {
+        grid-template-columns: 350px 1fr;
+    }
+
+    .order-prod {
+        padding-inline: 1rem;
+    }
+}
+
+@media (max-width: 620px) {
+    
+    .order-prod {
+        padding-inline: .5rem 0;
+    }
+
+    .order-details {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .track-btn {
+        align-items: start;
+    }
+
+    .track-btn button {
+        width: 190px;
+        max-width: 100%;
+        font-size: .9rem;
+        margin-left: .5rem;
+        margin-top: .7rem;
+    }
+
+    .order-button button {
+        width: 190px;
+        max-width: 100%;
+    }
+
+    .order-header .order-id, .order-header .order-price {
+        display: none;
+    }
+}
+
+@media (max-width: 540px) {
+    
+    .order-header p {
+        font-size: .9rem;
+    }
+
+    .order-header small {
+        font-weight: .8rem;
+    }
+}

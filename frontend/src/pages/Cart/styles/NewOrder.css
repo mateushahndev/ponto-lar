@@ -1,0 +1,37 @@
+.new-order {
+    max-width: 1200px;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 4rem;
+}
+
+h2 {
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.new-order-container {
+    display: flex;
+}
+
+@media (max-width: 1125px) {
+    
+    .new-order-container {
+        flex-direction: column-reverse;
+    }
+
+    .order {
+        margin-inline: auto;
+    }
+}
+
+@media (max-width: 515px) {
+    
+    .order {
+        width: 100%;
+    }
+}
